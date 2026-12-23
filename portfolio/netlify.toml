@@ -1,0 +1,3 @@
+[build.environment]
+  # @netlify/cache-utils needs os.availableParallelism (Node 18.14+)
+  NODE_VERSION = "22"
