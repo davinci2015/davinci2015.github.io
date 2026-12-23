@@ -75,7 +75,7 @@ h1{font-size:clamp(32px,9vw,46px);line-height:1.05;font-weight:800}h2{font-size:
 #nets button{width:100%;display:flex;justify-content:space-between;gap:10px;background:var(--deep);color:var(--cream);padding:9px 14px;text-align:left}
 #nets small{font-size:14px;font-weight:500;flex:none}
 #msg{visibility:hidden;width:100%;min-height:52px;padding:12px 16px;border-radius:14px;background:var(--cream);color:var(--ink);font-weight:700;font-size:19px}#msg.on{visibility:visible}
-.racun{background:var(--cream);color:var(--ink);border-radius:10px;padding:8px 18px;font-size:19px;margin-top:8px}
+.racun{background:var(--cream);color:var(--ink);border-radius:10px;padding:8px 18px;font-size:19px;margin-bottom:8px}
 #note{background:#ffe27a;color:#1f2f7a;padding:18px 20px 22px;transform:rotate(-2deg);box-shadow:5px 7px 0 var(--deep);font:700 27px/1.1 Caveat,"Segoe Print","Bradley Hand",cursive}
 #note b{display:block;margin-top:6px;font-size:clamp(30px,9vw,38px);overflow-wrap:anywhere}
 @media(min-width:620px){
@@ -93,10 +93,10 @@ h1{font-size:clamp(34px,4.6vw,60px)}h2{font-size:clamp(22px,2.3vw,30px)}
 @media(min-width:620px) and (max-height:560px){#garland{display:none}#room{bottom:0}#stage{gap:10px;padding-block:12px}}
 </style>
 <main id="stage">
+<p class="racun">Broj računa: <b>10774/9/1</b></p>
 <h1>Djedu ne radi internet</h1>
 <p>Bez Wi-Fija Djed ne može skinuti popis dobre djece. Popravi tri kvara i dobit ćeš lozinku.</p>
 <button class="main" id="go">Popravi Wi-Fi</button>
-<p class="racun">Broj računa: <b>10774/9/1</b></p>
 </main>
 <script>
 {
@@ -165,7 +165,7 @@ function nets(){
 function win(){
   run=false;
   scene.classList.add('won');
-  stage.innerHTML=`<div id="note">Lozinka za wifi:<b>moja_<wbr>žena_<wbr>ima_<wbr>puno_<wbr>želja_<wbr>friteza_<wbr>je_<wbr>jedna_<wbr>od_<wbr>njih</b></div><h2>Wifi je proradio!</h2><div class="row"><button class="main" id="again">Igraj ponovno</button></div><p class="racun">Broj računa: <b>10774/9/1</b></p>`;
+  stage.innerHTML=`<p class="racun">Broj računa: <b>10774/9/1</b></p><div id="note">Lozinka za wifi:<b>moja_<wbr>žena_<wbr>ima_<wbr>puno_<wbr>želja_<wbr>friteza_<wbr>je_<wbr>jedna_<wbr>od_<wbr>njih</b></div><h2>Wifi je proradio!</h2><div class="row"><button class="main" id="again">Igraj ponovno</button></div>`;
   $('#again').onclick=start;
 }
 $('#go').onclick=start;
