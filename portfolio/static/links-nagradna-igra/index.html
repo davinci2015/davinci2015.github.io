@@ -36,7 +36,7 @@ h1,h2,p{margin:0}
 <svg id="garland" viewBox="0 0 400 60" aria-hidden="true"><path d="M-5 6Q65 52 135 10 200 54 268 10 335 52 405 6" fill="none" stroke="#5f2a1f" stroke-width="2.5"/><g stroke="#5f2a1f" stroke-width="1"><ellipse cx="28" cy="27" rx="5" ry="7" fill="#ffd257"/><ellipse cx="66" cy="37" rx="5" ry="7" fill="#cf1f35"/><ellipse cx="104" cy="31" rx="5" ry="7" fill="#5fc8ff"/><ellipse cx="166" cy="32" rx="5" ry="7" fill="#7be495"/><ellipse cx="201" cy="39" rx="5" ry="7" fill="#ffd257"/><ellipse cx="236" cy="32" rx="5" ry="7" fill="#cf1f35"/><ellipse cx="300" cy="31" rx="5" ry="7" fill="#5fc8ff"/><ellipse cx="336" cy="37" rx="5" ry="7" fill="#7be495"/><ellipse cx="372" cy="27" rx="5" ry="7" fill="#ffd257"/></g></svg>
 <svg id="room" viewBox="0 -38 400 268" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Djed Božićnjak s telefonom u ruci sjedi za stolom pokraj routera">
 <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d1a4f"/><stop offset="1" stop-color="#5b4a9c"/></linearGradient><clipPath id="win"><rect x="34" y="34" width="112" height="112" rx="8"/></clipPath></defs>
-<path d="M0-1200h400V230H0z" fill="#e9937d"/><path d="M563-1200H900V230H190z" fill="#f0a58c"/>
+<path d="M-1200-1200h2800V230H-1200z" fill="#e9937d"/><path d="M563-1200H1600V230H190z" fill="#f0a58c"/>
 <rect x="26" y="26" width="128" height="128" rx="12" fill="#7d3b2b"/>
 <g clip-path="url(#win)"><path d="M34 34h112v112H34z" fill="url(#sky)"/><circle cx="118" cy="60" r="13" fill="#fff3e2"/>
 <path d="M34 118q30-22 58-6t54-8v44H34z" fill="#c9c4ee"/><path d="M34 130q40-14 112 2v16H34z" fill="#fff"/>
@@ -57,7 +57,7 @@ h1,h2,p{margin:0}
 <g id="happy"><path d="M239 101q6-5 12 0M273 101q6-5 12 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M250 142q12 14 24 0z" fill="#8a2232"/></g>
 <rect x="302" y="104" width="15" height="42" rx="5" fill="#2c1a35" transform="rotate(10 309 125)"/><path d="M336 230q8-60-18-88-12-4-14 8 6 30-4 60z" fill="#b8182e"/><circle cx="312" cy="142" r="11" fill="#fff"/>
 <!-- stol i router -->
-<path d="M0 204h400v1000H0z" fill="#8a4a31"/><path d="M0 204h400v6H0z" fill="#b8694a"/>
+<path d="M-1200 204h2800v1000H-1200z" fill="#8a4a31"/><path d="M-1200 204h2800v6H-1200z" fill="#b8694a"/>
 <path d="M92 178V138M160 178V138" stroke="#2c1a35" stroke-width="6" stroke-linecap="round"/>
 <rect x="76" y="174" width="100" height="30" rx="8" fill="#443056"/><path d="M76 192h100v4q0 8-8 8H84q-8 0-8-8z" fill="#2c1a35"/>
 <circle class="led" cx="104" cy="184" r="5"/><circle class="led" cx="126" cy="184" r="5"/><circle class="led" cx="148" cy="184" r="5"/>
@@ -65,7 +65,7 @@ h1,h2,p{margin:0}
 </div>
 <style>
 #stage{flex:1 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:14px 16px 18px;text-align:center;width:100%;max-width:560px;margin:auto}
-h1{font-size:clamp(32px,9vw,46px);line-height:1.05;font-weight:800}h2{font-size:22px;line-height:1.15;font-weight:800}
+h1{text-wrap:balance;font-size:clamp(32px,9vw,46px);line-height:1.05;font-weight:800}h2{font-size:22px;line-height:1.15;font-weight:800}
 #wires{width:100%;max-width:460px;touch-action:none;user-select:none;-webkit-user-select:none}
 #wires text{font:700 15px "Baloo 2",sans-serif;fill:var(--cream)}#wires g{cursor:pointer;outline:none}#wires g:focus-visible{outline:none}#wires g:focus-visible circle,#wires .sel circle{stroke:#fff;stroke-width:4}
 .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
@@ -75,27 +75,30 @@ h1{font-size:clamp(32px,9vw,46px);line-height:1.05;font-weight:800}h2{font-size:
 #nets button{width:100%;display:flex;justify-content:space-between;gap:10px;background:var(--deep);color:var(--cream);padding:9px 14px;text-align:left}
 #nets small{font-size:14px;font-weight:500;flex:none}
 #msg{visibility:hidden;width:100%;min-height:52px;padding:12px 16px;border-radius:14px;background:var(--cream);color:var(--ink);font-weight:700;font-size:19px}#msg.on{visibility:visible}
-.racun{background:var(--cream);color:var(--ink);border-radius:10px;padding:8px 18px;font-size:19px;margin-bottom:8px}
+#go{margin-top:14px}
 #note{background:#ffe27a;color:#1f2f7a;padding:18px 20px 22px;transform:rotate(-2deg);box-shadow:5px 7px 0 var(--deep);font:700 27px/1.1 Caveat,"Segoe Print","Bradley Hand",cursive}
-#note b{display:block;margin-top:6px;font-size:clamp(30px,9vw,38px);overflow-wrap:anywhere}
-@media(min-width:620px){
+#note b{display:block;margin:6px 0 14px;font-size:clamp(46px,14vw,60px);line-height:1}#note p{font-size:25px;line-height:1.1;text-wrap:balance}#note p+p{margin-top:8px}
+@media(min-width:480px) and (max-width:1023px){
+#room{inset:0 auto auto 50%;width:auto;height:100%;aspect-ratio:400/268;transform:translateX(-50%);overflow:visible}
+}
+@media(max-width:1023px) and (max-height:500px){#scene{min-height:150px}}
+@media(min-width:1024px){
 body{flex-direction:row}
 #scene{flex:0 0 54%;height:100%;min-height:0}
 #room{inset:auto 0 12% 0;height:auto;aspect-ratio:400/268;overflow:visible}
 #garland{display:block;position:absolute;top:0;left:0;width:100%;z-index:1}
 #stage{flex:1 1 0;height:100%;max-width:none;margin:0;padding:24px clamp(18px,4vw,64px);gap:18px;overflow-y:auto;justify-content:safe center}
 #stage>*{max-width:520px;flex:none}
-h1{font-size:clamp(34px,4.6vw,60px)}h2{font-size:clamp(22px,2.3vw,30px)}
+h1{text-wrap:balance;font-size:clamp(34px,4.6vw,60px)}h2{font-size:clamp(22px,2.3vw,30px)}
 #wires{max-width:520px}#rud{height:min(230px,32vh)}
-#note b{font-size:clamp(28px,3.2vw,42px)}
+#note b{font-size:clamp(46px,5vw,72px)}
 }
-@media(min-width:620px) and (max-aspect-ratio:1){#room{bottom:26%}}
-@media(min-width:620px) and (max-height:560px){#garland{display:none}#room{bottom:0}#stage{gap:10px;padding-block:12px}}
+@media(min-width:1024px) and (max-aspect-ratio:1){#room{bottom:26%}}
+@media(min-width:1024px) and (max-height:560px){#garland{display:none}#room{bottom:0}#stage{gap:10px;padding-block:12px}}
 </style>
 <main id="stage">
-<p class="racun">Broj računa: <b>10774/9/1</b></p>
-<h1>Djedu ne radi internet</h1>
-<p>Bez Wi-Fija Djed ne može skinuti popis dobre djece.<br>Popravi tri kvara i dobit ćeš lozinku.</p>
+<h1>Oh ne, Djedu ne radi internet</h1>
+<p>Bez interneta Djed ne može skinuti popis dobre djece.<br>Popravi tri kvara i dobit ćeš lozinku.</p>
 <button class="main" id="go">Popravi Wi-Fi</button>
 </main>
 <script>
@@ -152,7 +155,7 @@ function nets(){
   const N=[['zlocesta_djeca_2.4G','Spojeno'],['dobra_djeca_5G','Zaključano']];
   const order=N;
   
-  const list=()=>{stage.innerHTML='<h2>Prebaci Djeda na mrežu za dobru djecu</h2><ul id="nets"></ul><p id="msg" role="status"></p>';fill()};
+  const list=()=>{stage.innerHTML='<h2>Prebaci Djeda na bržu mrežu</h2><ul id="nets"></ul><p id="msg" role="status"></p>';fill()};
   const fill=()=>{$('#nets').innerHTML=order.map(n=>`<li><button data-n="${n[0]}"><span>${n[0]}</span><small>${n[1]}</small></button></li>`).join('')};
   stage.onclick=e=>{const b=e.target.closest('[data-n]');if(!b||!run)return;const n=b.dataset.n;if(n!=='dobra_djeca_5G'){const m=$('#msg');m.textContent='Na tu sam već spojen. Prespora je!';m.classList.add('on');return};ask()};
   const ask=()=>{
@@ -165,12 +168,12 @@ function nets(){
 function win(){
   run=false;
   scene.classList.add('won');
-  stage.innerHTML=`<p class="racun">Broj računa: <b>10774/9/1</b></p><div id="note">Lozinka za wifi:<b>moja_<wbr>žena_<wbr>ima_<wbr>puno_<wbr>želja_<wbr>friteza_<wbr>je_<wbr>jedna_<wbr>od_<wbr>njih</b></div><h2>Wifi je proradio!</h2><div class="row"><button class="main" id="again">Igraj ponovno</button></div>`;
+  stage.innerHTML=`<div id="note">Lozinka za wifi:<b>10774/9/1</b><p>PS. Lozinka je ujedno i broj računa.</p><p>PPS. Moja žena ima puno želja, a friteza je jedna od njih.</p><p>PPPS. Ove godine je bila stvarno dobra.</p></div><h2>Wifi je proradio!</h2><div class="row"><button class="main" id="again">Igraj ponovno</button></div>`;
   $('#again').onclick=start;
 }
 $('#go').onclick=start;
 // rukopis se učita odmah, da papirić na kraju ne promijeni font pred očima
-document.fonts?.load('700 30px Caveat','Lozinka_ž').catch(()=>{});
+document.fonts?.load('700 30px Caveat','Lozinka ž').catch(()=>{});
 }
 </script>
 </body>
